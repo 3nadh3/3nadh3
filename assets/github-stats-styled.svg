@@ -8,8 +8,8 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Trinadh's GitHub Stats, Rank: C</title>
-        <desc id="descId">Total Stars Earned: 6, Total Commits  (last year) : 76, Total PRs: 7, Total Issues: 0, Contributed to (last year): 1</desc>
+        <title id="titleId">Trinadh's GitHub Stats, Rank: C+</title>
+        <desc id="descId">Total Stars Earned: 6, Total Commits  (last year) : 92, Total PRs: 9, Total Issues: 0, Contributed to (last year): 1</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -57,7 +57,7 @@
       opacity: 0.2;
     }
     .rank-circle {
- stroke-dashoffset: 221.6008175379466;
+ stroke-dashoffset: 218.56931545548238;
       stroke: #ff5264;
       stroke-dasharray: 250;
       fill: none;
@@ -74,7 +74,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 221.6008175379466;
+        stroke-dashoffset: 218.56931545548238;
       }
     }
   
@@ -144,7 +144,7 @@
         <g class="rank-text">
           
         <text x="-5" y="3" alignment-baseline="central" dominant-baseline="central" text-anchor="middle" data-testid="level-rank-icon">
-          C
+          C+
         </text>
       
         </g>
@@ -178,7 +178,7 @@
         x="219.01"
         y="12.5"
         data-testid="commits"
-      >76</text>
+      >92</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="" transform="translate(25, 0)">
@@ -193,7 +193,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >7</text>
+      >9</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="" transform="translate(25, 0)">
